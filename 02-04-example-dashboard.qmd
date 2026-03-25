@@ -1,0 +1,9 @@
+---
+title: "Example dashboard"
+---
+
+Below is an embedded Shiny app deployed at <https://joshcullen.shinyapps.io/species_occurrence_dashboard/>, which demonstrates how to combine some of the different features introduced in previous sections. Data included in this app are simulated occurrence records of fake aquatic species sampled throughout Canada.
+
+```{=html}
+<iframe width="900" height="650" src="https://joshcullen.shinyapps.io/species_occurrence_dashboard/"></iframe>
+```

@@ -1,0 +1,13 @@
+name: species_occurrence_dashboard
+title: species_occurrence_dashboard
+username: joshcullen
+account: joshcullen
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 13835636
+bundleId: 9719210
+url: https://joshcullen.shinyapps.io/species_occurrence_dashboard/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
+ignoredFiles: 02-01-01-exploring themes.R|02-01-02-custom themes.R|02-01-03-light and dark mode.R|02-02-01-leaflet demo.R|02-02-02-simple leaflet shiny app.R|02-02-03-leaflet shiny reactivity.R|leaflet_utils.R|data
